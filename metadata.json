@@ -1,0 +1,5 @@
+{
+  "name": "Ludo Grand Tournament",
+  "description": "A professional Ludo gaming platform with admin controls, real-time matches, and support chat.",
+  "requestFramePermissions": []
+}

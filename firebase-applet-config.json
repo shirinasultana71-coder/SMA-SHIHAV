@@ -1,0 +1,11 @@
+{
+  "apiKey": "AIzaSyAWo-V9JG-CKEBdbKC37J8AAw3zEjfNCoY",
+  "authDomain": "ludo-grand-tournament.firebaseapp.com",
+  "databaseURL": "https://ludo-grand-tournament-default-rtdb.firebaseio.com",
+  "projectId": "ludo-grand-tournament",
+  "storageBucket": "ludo-grand-tournament.firebasestorage.app",
+  "messagingSenderId": "675711186995",
+  "appId": "1:675711186995:web:f7f58971313f09f10f4b46",
+  "measurementId": "G-P5FMSJ5YKT",
+  "firestoreDatabaseId": "(default)"
+}
